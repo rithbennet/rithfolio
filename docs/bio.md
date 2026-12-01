@@ -8,7 +8,7 @@ How to use it:
 - 🚫 marks things that must not appear on the site.
 - A copy syncs to Google Drive (`My Drive/rith.dev/`) after every commit or pull on Harith's Mac (`scripts/sync-docs.sh`). Edit this repo copy; the Drive copy gets overwritten.
 
-_Last updated: 8 Oct 2026, from Harith's own telling plus files on his Mac._
+_Last updated: 1 Dec 2026, from Harith's own telling plus files on his Mac. The current resume is the source of truth for roles, titles and dates; where older notes below disagree with it, the resume wins._
 
 ---
 
@@ -19,14 +19,15 @@ _Last updated: 8 Oct 2026, from Harith's own telling plus files on his Mac._
 | Name | Harith Bennet |
 | Goes by | Harith (handle `rithbennet`, site `rith.dev`) |
 | Based in | Kuala Lumpur, Malaysia |
-| One-liner | Founder and tech nerd building DagangNow |
-| Home hero line | "AI engineer, entrepreneur, founder of DagangNow" (his words, 8 Oct 2026) |
-| Current role | CEO of Daganoss Sdn. Bhd., the company behind **DagangNow** (confirmed 8 Oct 2026; not "Daganoss Digital") |
+| One-liner | Software Engineer · Backend & Data Platforms (resume headline, 1 Dec 2026) |
+| Home hero line | "Software engineer at Ola Digital, working on backend and data platforms" (1 Dec 2026) |
+| Current role | Developer (Data & Backend), **Ola Digital Sdn. Bhd.**, Nov 2026 to now, for a national fuel retailer (never name the client) |
+| Previous role | Solution Developer, **Daganoss Digital Sdn. Bhd.**, May–Oct 2026 (part-time May–Jun, full-time from Jul). Designed and built **DagangNow** there |
 | Self-description | "Basically just a tech nerd. I nerd out about tech and the little, little details." |
 | Known as (uni) | "The camera guy" |
 | Age | 23 (Oct 2026) |
 
-Founder, not co-founder (confirmed 8 Oct 2026).
+🚫 Don't call him founder, CEO or entrepreneur, or say he's running DagangNow (1 Dec 2026: contradicts his resume and employment contracts).
 
 ## 2. Origin story (age 15)
 
@@ -96,7 +97,7 @@ The internship is when he went deep.
   - set up **AWS** (EC2 instances, cloud infrastructure)
   - **placed at a gas-company client** as a full-stack engineer, mostly doing **data engineering**: AWS QuickSight, maintaining **Glue** jobs, **PySpark** and a lot of SQL
   - helped **build and prototype an AI tool** for that client's whole department
-- 🚫 Never name the client company on the site. Say "a gas company" or "an energy client".
+- 🚫 Never name the client company on the site. Say "a national fuel retailer" (1 Dec 2026).
 
 - Dates: **intern from August 2025**, then **full-stack engineer (full-time) February to July 2026**.
 - Resume titles: "Engineer Intern" (Aug 2025 – Feb 2026), then "Full Stack Engineer / Data Engineer" (Feb – Jul 2026). Resume details: legacy pipelines supporting 1,000+ locations, 5+ AWS pipelines (Glue, Step Functions, EventBridge, S3, Boto3), local Glue dev in Docker.
@@ -110,7 +111,9 @@ The internship is when he went deep.
 - ⚠️ **Sentuh Creative**: your Drive account is on this domain, and there's a contract for services. What's the relationship? Should it appear on Work?
 - Older side projects in the current site: CalTrack (calorie tracker), GameRent (rental marketplace), HMM-LSTM (ML research), PDF Tool, Go Weather (CLI), AchievTrack. ⚠️ Keep, or archive quietly?
 
-## 6. Now: DagangNow
+## 6. DagangNow (built at Daganoss Digital, May–Oct 2026)
+
+> 1 Dec 2026: the notes below predate the resume update. He was a solution developer at Daganoss Digital, not founder or CEO, and has been at Ola Digital since November 2026.
 
 - **Started:** August 2026, the month after leaving Asterisk.
   - Founder, confirmed again 9 Oct 2026. The Oct 2026 resume's "Co-Founder & CEO" is wrong and needs fixing in the PDF.

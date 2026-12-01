@@ -4,9 +4,9 @@ export const site = {
   fullName: "Harith Bennet",
   domain: "rith.dev",
   url: "https://rith.dev",
-  tagline: "founder and tech nerd",
+  tagline: "Software Engineer · Backend & Data Platforms",
   description:
-    "Harith Bennet is a founder and tech nerd in Kuala Lumpur, building DagangNow. Work, a diary, AI reports and photographs.",
+    "Harith Bennet is a software engineer in Kuala Lumpur working on backend and data platforms, cloud and applied AI. Work, a diary, AI reports and photographs.",
   email: "harith.bennett@gmail.com",
   location: "Kuala Lumpur",
   // the share card and the photo search engines attach to the name; a 1200px copy of public/pfp.jpg

@@ -15,7 +15,7 @@ const host = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\
 const education = [
   {
     course: "Bachelor of Computer Science (Software Engineering) with Honours",
-    note: "Universiti Teknologi Malaysia, Kuala Lumpur. CGPA 3.80, and a Yayasan Telekom Malaysia scholar from 2023 to 2026.",
+    note: "Universiti Teknologi Malaysia, Kuala Lumpur. CGPA 3.80, Dean's List, and a Yayasan Telekom Malaysia scholar from 2023 to 2026.",
     kind: "Degree",
     period: "2022–26",
     logo: "/logos/utm.png",
@@ -32,7 +32,7 @@ const education = [
 
 <BaseLayout
   title="Work"
-  description="What Harith Bennet has built: DagangNow, full-stack and data engineering at Asterisk Digital, a campus photo studio, and side projects."
+  description="What Harith Bennet has built: data and backend engineering at Ola Digital, DagangNow at Daganoss Digital, full-stack and data engineering at Asterisk Digital, a campus photo studio, and side projects."
   canonical={`${site.url}/work`}
   ogUrl={`${site.url}/work`}
 >
@@ -54,7 +54,7 @@ const education = [
             <DeskObject name="phone" label="DagangNow on a phone" class="f-phone" />
             <p class="art-caption">
               <strong>{featured.data.title}</strong>
-              <small>Building now</small>
+              {featured.data.period && <small>{featured.data.period}</small>}
             </p>
           </div>
           <div>
