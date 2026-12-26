@@ -1,0 +1,147 @@
+---
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+
+const games = (await getCollection("games", (g) => g.data.published)).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout
+  title="Gameslop"
+  description="Small browser games by Harith Bennet. Nothing to install."
+  canonical={`${site.url}/gameslop`}
+  ogUrl={`${site.url}/gameslop`}
+>
+  <div class="page wide">
+    <header class="head">
+      <p class="eyebrow">Gameslop</p>
+      <h1 class="h1">Games I made</h1>
+      <p class="intro">Small games I made that run in your browser. Nothing to install.</p>
+    </header>
+
+    <ul class="games">
+      {
+        games.map(({ data }, i) => (
+          <li class="game">
+            <Image
+              class="cover"
+              src={data.cover}
+              alt={data.coverAlt}
+              widths={[400, 640, 900, 1280]}
+              sizes="(max-width: 760px) calc(100vw - 72px), 530px"
+              format="webp"
+              loading={i === 0 ? "eager" : "lazy"}
+            />
+            <h2 class="h3">{data.title}</h2>
+            <p class="summary">{data.summary}</p>
+            <div class="foot">
+              {data.controls && <p class="meta">{data.controls}</p>}
+              <a class="pill" href={data.link} target="_blank" rel="noopener" aria-label={`Play ${data.title}`}>
+                Play
+              </a>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</BaseLayout>
+
+<style>
+  .head {
+    max-width: 42rem;
+  }
+  .intro {
+    margin: 16px 0 0;
+    font-size: 14.5px;
+    color: var(--body);
+  }
+  /* flex rather than grid, so an odd last card sits in the middle */
+  .games {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 48px 32px;
+    margin: 56px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .game {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: calc(50% - 16px);
+    padding: 12px 12px 20px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: var(--surface);
+    box-shadow: var(--paper-shadow);
+    rotate: -1deg;
+    transition: rotate 0.25s var(--ease-hover), translate 0.25s var(--ease-hover);
+  }
+  .game:nth-child(even) {
+    rotate: 1.2deg;
+  }
+  .game:hover,
+  .game:focus-within {
+    rotate: 0deg;
+    translate: 0 -4px;
+  }
+  /* a strip of tape holding the print up */
+  .game::before {
+    content: "";
+    position: absolute;
+    top: -11px;
+    left: 50%;
+    width: 92px;
+    height: 24px;
+    translate: -50% 0;
+    rotate: -3deg;
+    background: var(--tape);
+  }
+  .cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 2px;
+  }
+  h2 {
+    margin: 18px 8px 0;
+  }
+  .summary {
+    margin: 8px 8px 0;
+    font-size: 14px;
+    color: var(--body);
+  }
+  /* pushed to the bottom so the Play buttons line up across a row */
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin: auto 8px 0;
+    padding-top: 18px;
+  }
+  .foot .meta {
+    margin: 0;
+  }
+  .pill {
+    flex: none;
+    margin-left: auto;
+  }
+
+  @media (max-width: 760px) {
+    .game {
+      width: 100%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .game:hover,
+    .game:focus-within {
+      translate: none;
+    }
+  }
+</style>

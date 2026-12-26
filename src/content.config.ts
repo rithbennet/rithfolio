@@ -87,4 +87,21 @@ const series = defineCollection({
   }),
 });
 
-export const collections = { posts, reports, work, gallery, series };
+// Games: the browser games on /gameslop. A new game is one .md file here with its picture beside it.
+const games = defineCollection({
+  loader: glob({ pattern: "*.md", base: "./content/games" }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      summary: z.string(),
+      // 16:9, e.g. `cover: ./fashion-walk.webp`
+      cover: image(),
+      coverAlt: z.string(),
+      link: z.string().url(),
+      controls: z.string().optional(),
+      order: z.number().default(100),
+      published: z.boolean().default(true),
+    }),
+});
+
+export const collections = { posts, reports, work, gallery, series, games };
